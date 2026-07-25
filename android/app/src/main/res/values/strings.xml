@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Albion Business Tracker</string>
+    <string name="title_activity_main">Albion Business Tracker</string>
+    <string name="package_name">com.cuwan.albiontracker</string>
+    <string name="custom_url_scheme">com.cuwan.albiontracker</string>
+</resources>
